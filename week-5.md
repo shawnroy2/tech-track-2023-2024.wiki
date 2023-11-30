@@ -75,18 +75,6 @@ Its now only creating the donut chart when the player selects it but the problem
 
 After this i tried putting the donut chart and barchart in different component but that was also a waste of time and didnt work. After a while i felt demotivated again and i just gave up trying to fix it considering 4-5 hours had gone past already and timing wasn't really on my side.
   
-  
-# Friday 
-Friday i continued with the styling. I now basically had a working barchart and donut chart and i wanted to make the colors fit the selected players so i started my day off by doing just that. I created a function with an array of the players and the fitting colors which would get called when u select the player with a button.  
-It worked but another problem came... the bars would start overlapping again...........  
-<img width="434" alt="image" src="https://github.com/shawnroy2/tech-track-2023-2024/assets/27526178/ed9c0963-c786-4bf9-bef6-b44b6065b414">
-<img width="477" alt="image" src="https://github.com/shawnroy2/tech-track-2023-2024/assets/27526178/1578ff21-0170-4f1e-be5f-da5d4d55a289">  
-
-I simplified the function array and changed the width and padding of the bars so they would stop overlapping luckily this worked  
-
-<img width="267" alt="image" src="https://github.com/shawnroy2/tech-track-2023-2024/assets/27526178/7ab7a098-f0dd-4755-b90f-753c6f452f68">
-<img width="326" alt="image" src="https://github.com/shawnroy2/tech-track-2023-2024/assets/27526178/022b2e28-34a8-49eb-8501-0cd52736f6a5">
-<img width="387" alt="image" src="https://github.com/shawnroy2/tech-track-2023-2024/assets/27526178/e618a92a-9e2e-4c38-baaa-dffb048792a1">  
 
 
 
