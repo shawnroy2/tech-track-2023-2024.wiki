@@ -6,7 +6,7 @@ After this i converted it to a json file and put it into my Svelte boilerplate f
 <img width="1051" alt="json copde" src="https://github.com/shawnroy2/tech-track-2023-2024/assets/27526178/53d034e0-1f81-4abf-b234-9cfacb7e44ac">
 
 # Wednesday
-Now it was time for me to actually do something with this data. First i knew i had to make a barchart. 
+Now it was time for me to actually do something with this data. First i knew i had to make a barchart. </br>
 <img width="395" alt="barchart 1" src="https://github.com/shawnroy2/tech-track-2023-2024/assets/27526178/3ebe1975-c421-4208-ac8c-cad231b3abd0">
 
 ## My first problem
@@ -18,6 +18,6 @@ After a while of trial and error i got up the courage to ask my teacher. I asked
 <img width="504" alt="Filter functrion" src="https://github.com/shawnroy2/tech-track-2023-2024/assets/27526178/22e9603f-5314-4710-a581-475ef4f47d0b">
 
 Vincent explained to me the importance of creating functions which we could later re-use in our code so i didnt have to write the same function everytime but instead i could create 1 function and recall it whenever i needed it. After this i added some labels and buttons and i eneded up with this.
-</br?
+</br>
 <img width="419" alt="barchart labels" src="https://github.com/shawnroy2/tech-track-2023-2024/assets/27526178/a8d0c79d-3552-4919-976d-879e171427a2">
 
