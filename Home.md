@@ -6,6 +6,3 @@ Hello and welcome to the official wiki for Shawn's Tech Track. In this wiki you 
 
 
 
-   https://app.netlify.com/sites/ephemeral-dusk-2e7abe/configuration/general  
-
-
