@@ -11,6 +11,7 @@ Now it was time for me to actually do something with this data. First i knew i h
 
 ## My first problem
 It worked but the problem was that i wasnt fetching data from my dataset. It was an own made dataset and there were no labels visible.
+</br>
 <img width="265" alt="problem 1" src="https://github.com/shawnroy2/tech-track-2023-2024/assets/27526178/597e9656-62ec-4a5e-873e-94c163617422">
 
 After a while of trial and error i got up the courage to ask my teacher. I asked Vincent "I have a barchart but the problem is that its not really fetching the data how i want to" Vincent explained to me that what i wanted was a function which would filter the data of the players. After we established what we wanted with the help of vincent i created this line right here:
