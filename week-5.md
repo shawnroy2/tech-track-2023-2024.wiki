@@ -78,7 +78,7 @@ After this i tried putting the donut chart and barchart in different component b
   
 # Friday 
 Friday i continued with the styling. I now basically had a working barchart and donut chart and i wanted to make the colors fit the selected players so i started my day off by doing just that. I created a function with an array of the players and the fitting colors which would get called when u select the player with a button.  
-It worked but another problem came... the bars would start overlapping again...........
+It worked but another problem came... the bars would start overlapping again...........  
 <img width="434" alt="image" src="https://github.com/shawnroy2/tech-track-2023-2024/assets/27526178/ed9c0963-c786-4bf9-bef6-b44b6065b414">
 <img width="477" alt="image" src="https://github.com/shawnroy2/tech-track-2023-2024/assets/27526178/1578ff21-0170-4f1e-be5f-da5d4d55a289">  
 
