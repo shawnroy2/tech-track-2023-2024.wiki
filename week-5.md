@@ -38,7 +38,31 @@ A new problem occured, When i would change players the bars from the barchart wo
 
 Finally after a lot and i mean **ALOT** of troubleshooting i finally fixed the problem.  
 
-<img width="708" alt="image" src="https://github.com/shawnroy2/tech-track-2023-2024/assets/27526178/d9e12451-25ea-44ce-8554-aac694573406">
+<img width="708" alt="image" src="https://github.com/shawnroy2/tech-track-2023-2024/assets/27526178/d9e12451-25ea-44ce-8554-aac694573406"> 
+
+# Thursday
+
+After this i went back to my initial idea of wanting to add a donut chart. I started by making a dropdown menu where u could select the donut chart  
+<img width="329" alt="image" src="https://github.com/shawnroy2/tech-track-2023-2024/assets/27526178/957936e8-2f96-4bcb-b6f0-a74061bb1bd4">
+<img width="328" alt="image" src="https://github.com/shawnroy2/tech-track-2023-2024/assets/27526178/545ef78e-45f6-404f-a55e-2cfe0de75c7d">  
+
+I created a function where the donut chart was being drawn  
+<img width="420" alt="image" src="https://github.com/shawnroy2/tech-track-2023-2024/assets/27526178/5f210d1a-30f8-4699-93a3-2ef3b406a313">
+  
+Then i added a legend and a title  
+<img width="365" alt="image" src="https://github.com/shawnroy2/tech-track-2023-2024/assets/27526178/257b50da-dbd3-4e75-9cc2-f1fdaeefceaa">
+<img width="272" alt="image" src="https://github.com/shawnroy2/tech-track-2023-2024/assets/27526178/efa8e6dd-bda5-402b-851b-c607dc7b709e">
+<img width="274" alt="image" src="https://github.com/shawnroy2/tech-track-2023-2024/assets/27526178/98aa904b-cbe8-4a1a-8dc0-713c3644db83">  
+
+Again its not perfect but its something. Atleast the donut chart functions and updates now after selecting the player so i was more than happy.
+
+
+
+
+
+
+
+
 
 
 
