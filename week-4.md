@@ -26,4 +26,7 @@ Vincent explained to me the importance of creating functions which we could late
 <img width="419" alt="barchart labels" src="https://github.com/shawnroy2/tech-track-2023-2024/assets/27526178/a8d0c79d-3552-4919-976d-879e171427a2">
 
 # Friday
+After this i figured it was time to add a second chart... A donut chart! I now had a working barchart and donut chart. Yay.. only problem was that i realised this was looking like a whole lot of nothing and we were already at the end of week 4... oh no. Another problem was that i wanted my donut chart and barchart to update together showing both stats of the player selected with the click of a button.
+
+<img width="461" alt="image" src="https://github.com/shawnroy2/tech-track-2023-2024/assets/27526178/0f82fe42-8f8c-40bd-829a-905c1efeb15d">
 
