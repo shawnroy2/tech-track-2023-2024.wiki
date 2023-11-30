@@ -10,7 +10,7 @@ So i started by asking my teacher how i could make something like this because i
 
 <img width="227" alt="image" src="https://github.com/shawnroy2/tech-track-2023-2024/assets/27526178/0eefbf2a-f395-4a6c-8300-a1dd0ecf4dde">
 
-I gave the image some styling and made the position obsolute. I also gave the image a z index higher than the chart so they could overlap
+I gave the image some styling and made the position obsolute. I also gave the image a z index higher than the chart so they could overlap  
 <img width="226" alt="image" src="https://github.com/shawnroy2/tech-track-2023-2024/assets/27526178/94e29e38-3a7d-4632-bd53-e9d12b54d931">
 <img width="245" alt="image" src="https://github.com/shawnroy2/tech-track-2023-2024/assets/27526178/22a55584-3056-4a2f-9217-c546f32502e2">
 <img width="166" alt="image" src="https://github.com/shawnroy2/tech-track-2023-2024/assets/27526178/e19ff207-d254-4359-87ad-a115d6fda764">
