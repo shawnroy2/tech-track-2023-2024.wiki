@@ -22,3 +22,5 @@ Vincent explained to me the importance of creating functions which we could late
 
 <img width="419" alt="barchart labels" src="https://github.com/shawnroy2/tech-track-2023-2024/assets/27526178/a8d0c79d-3552-4919-976d-879e171427a2">
 
+# Friday
+
