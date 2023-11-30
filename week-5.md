@@ -15,6 +15,18 @@ I gave the image some styling and made the position obsolute. I also gave the im
 <img width="245" alt="image" src="https://github.com/shawnroy2/tech-track-2023-2024/assets/27526178/22a55584-3056-4a2f-9217-c546f32502e2">
 <img width="519" alt="image" src="https://github.com/shawnroy2/tech-track-2023-2024/assets/27526178/84d0b7de-4212-4bc7-b51c-225b67e2223c">
 
-Het is nog niet helemaal perfect maar het lijkt tenminste op iets
+_Its not perfect but its something._
+
+# Tuesday
+To create some clearness i removed the donut chart from my code and changed the barchart so it would be rendered horizontaly on the y axis i also added a flex box to the main and aligned the content to the center with some css.  
+<img width="171" alt="image" src="https://github.com/shawnroy2/tech-track-2023-2024/assets/27526178/82a98951-aa0c-4885-b5c8-96bec9d3adbb">
+<img width="158" alt="image" src="https://github.com/shawnroy2/tech-track-2023-2024/assets/27526178/229ba2ad-1e31-4185-9ef9-fab65ac26b38">
+<img width="389" alt="image" src="https://github.com/shawnroy2/tech-track-2023-2024/assets/27526178/3d648255-cfe8-47a4-bf40-65728496a1de">  
+
+<img width="790" alt="image" src="https://github.com/shawnroy2/tech-track-2023-2024/assets/27526178/276d100e-379e-44b4-98b4-238efaa999f8">
+
+
+
+
 
 
