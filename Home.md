@@ -5,3 +5,7 @@ Hello and welcome to the official wiki for Shawn's Tech Track. In this wiki you 
 <img width="950" alt="wiki" src="https://github.com/shawnroy2/Tech-track-23-24/assets/27526178/d0553a96-9053-4fa3-a725-0ccd8fd96cab">
 
 
+
+   https://app.netlify.com/sites/ephemeral-dusk-2e7abe/configuration/general  
+
+
