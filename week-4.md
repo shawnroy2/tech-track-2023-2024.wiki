@@ -1,5 +1,6 @@
 # Danny de Vries
-Starting off our first class of the week we got a guest lecture from Danny, another teacher at our school HVA.
+Starting off our first class of the week we got a guest lecture from Danny, another teacher at our school HVA. Danny first started off by introducing himself and saying he liked techy stuff and karting. Im not going to explain his whole lifestory that he told us so lets skip to the lecture part. Danny taught us about Async and sync. Async coding was helpful for code where u have alot of tasks or information it needs to run. Async makes it so u dont have to wait as long by simultaniously running different parts of the code. Sync code means an operation will only be done after the previous one is done so u **have** to wait. this isnt necesseraly a bad thing but if u have a long list of tasks it may be annoying for the user because he/she will have to wait a long period of time
+
 # Monday
 Oh boy... this is where the real struggles would begin. It was finally time to start actually making something. I didnt know where to begin but i know it was a good start to first implement my data. So i did just that! I fetched a csv online with different stats of players ranging from 1940 till now. This was a bit much so first i made the csv file smaller by selecting only 2012 till 2023 as i wanted to make a datavisualisation about the best running backs within the last decade. 
 
