@@ -1,3 +1,5 @@
+# Danny de Vries
+Starting off our first class of the week we got a guest lecture from Danny, another teacher at our school HVA.
 # Monday
 Oh boy... this is where the real struggles would begin. It was finally time to start actually making something. I didnt know where to begin but i know it was a good start to first implement my data. So i did just that! I fetched a csv online with different stats of players ranging from 1940 till now. This was a bit much so first i made the csv file smaller by selecting only 2012 till 2023 as i wanted to make a datavisualisation about the best running backs within the last decade. 
 
