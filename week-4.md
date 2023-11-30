@@ -18,7 +18,7 @@ After a while of trial and error i got up the courage to ask my teacher. I asked
 
 <img width="504" alt="Filter functrion" src="https://github.com/shawnroy2/tech-track-2023-2024/assets/27526178/22e9603f-5314-4710-a581-475ef4f47d0b">
 
-Vincent explained to me the importance of creating functions which we could later re-use in our code so i didnt have to write the same function everytime but instead i could create 1 function and recall it whenever i needed it. After this i added some labels and buttons and i eneded up with this.
-</br>
+Vincent explained to me the importance of creating functions which we could later re-use in our code so i didnt have to write the same function everytime but instead i could create 1 function and recall it whenever i needed it. After this i added some labels and buttons and i eneded up with this.  
+
 <img width="419" alt="barchart labels" src="https://github.com/shawnroy2/tech-track-2023-2024/assets/27526178/a8d0c79d-3552-4919-976d-879e171427a2">
 
