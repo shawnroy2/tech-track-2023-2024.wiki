@@ -18,12 +18,28 @@ I gave the image some styling and made the position obsolute. I also gave the im
 _Its not perfect but its something._
 
 # Tuesday
-To create some clearness i removed the donut chart from my code and changed the barchart so it would be rendered horizontaly on the y axis i also added a flex box to the main and aligned the content to the center with some css.  
+To create some clearness i removed the donut chart from my code and changed the barchart so it would be rendered horizontaly on the y axis i also added a flex box to the main and aligned the content to the center with some css. i also removed the labels of the axis since they were hidden behind the image anyways and i found this more aesthetically pleasing.
 <img width="171" alt="image" src="https://github.com/shawnroy2/tech-track-2023-2024/assets/27526178/82a98951-aa0c-4885-b5c8-96bec9d3adbb">
 <img width="158" alt="image" src="https://github.com/shawnroy2/tech-track-2023-2024/assets/27526178/229ba2ad-1e31-4185-9ef9-fab65ac26b38">
 <img width="389" alt="image" src="https://github.com/shawnroy2/tech-track-2023-2024/assets/27526178/3d648255-cfe8-47a4-bf40-65728496a1de">  
 
 <img width="790" alt="image" src="https://github.com/shawnroy2/tech-track-2023-2024/assets/27526178/276d100e-379e-44b4-98b4-238efaa999f8">
+
+
+**There we go!!! finally starting to look like something.**
+
+Now it was time to do some more pretty work. I added an animation to my code  
+
+<img width="504" alt="image" src="https://github.com/shawnroy2/tech-track-2023-2024/assets/27526178/07c24990-fc51-43a4-a2fe-005612a4dd33">
+
+A new problem occured, When i would change players the bars from the barchart wouldnt stay the same width and they would overlap eachother
+<img width="386" alt="image" src="https://github.com/shawnroy2/tech-track-2023-2024/assets/27526178/f8a2ed6f-4474-4108-a1cb-21548e318aa6">
+<img width="339" alt="image" src="https://github.com/shawnroy2/tech-track-2023-2024/assets/27526178/36ccc0e4-c3e3-4208-b562-a2285b621636">  
+
+Finally after a lot and i mean **ALOT** of troubleshooting i finally fixed the problem.  
+
+<img width="708" alt="image" src="https://github.com/shawnroy2/tech-track-2023-2024/assets/27526178/d9e12451-25ea-44ce-8554-aac694573406">
+
 
 
 
