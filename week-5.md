@@ -56,6 +56,53 @@ Then i added a legend and a title
 
 Again its not perfect but its something. Atleast the donut chart functions and updates now after selecting the player so i was more than happy.
 
+Sadly a new problem occured which i wasnt able to fix... You see after i would go back from the donut chart to the barchart the barchart wouldnt show up its only when i refreshed the page that the barchart would show up again. I tried everything from changing the updatechart function to changing the lifecycle hook of my code with afterupdate here's a few things i tried and none of them worked.  
+
+<img width="395" alt="image" src="https://github.com/shawnroy2/tech-track-2023-2024/assets/27526178/155a878a-8d4a-4f45-b2bc-c2d67ddbefcc">
+
+I added console logs to my code to see what was happening. I saw its creating donut charts even when im still in the barchart section.   
+<img width="1191" alt="image" src="https://github.com/shawnroy2/tech-track-2023-2024/assets/27526178/1905428d-ba62-4835-8e4a-63409e28fbae">  
+
+I tried making it so the donut charts are only being made when selected thinking it might be a rendering issue. But still no luck sadly  
+<img width="324" alt="image" src="https://github.com/shawnroy2/tech-track-2023-2024/assets/27526178/55131a21-0acd-4edf-963a-9071d8f80872">
+  
+After this i tried adding an async function to changeplayer and i removed the createdonutchart call in the afterupdate hook so it would only create the donut chart when the user selects it. i also added logs to see what was happening again.  
+<img width="328" alt="image" src="https://github.com/shawnroy2/tech-track-2023-2024/assets/27526178/853dbe86-9a42-4b70-98da-64e983b76b86">  
+  
+Its now only creating the donut chart when the player selects it but the problem of the barchart not showing up still consists eventhough it says chart updated in the console logs :(  
+<img width="477" alt="image" src="https://github.com/shawnroy2/tech-track-2023-2024/assets/27526178/e7fa4f24-094c-4e82-a73d-444d1b04f876">
+<img width="484" alt="image" src="https://github.com/shawnroy2/tech-track-2023-2024/assets/27526178/82c0884f-665d-4a11-8721-e626f37a716b">  
+
+After this i tried putting the donut chart and barchart in different component but that was also a waste of time and didnt work. After a while i felt demotivated again and i just gave up trying to fix it considering 4-5 hours had gone past already and timing wasn't really on my side.
+  
+  
+# Friday 
+Friday i continued with the styling. I now basically had a working barchart and donut chart and i wanted to make the colors fit the selected players so i started my day off by doing just that. I created a function with an array of the players and the fitting colors which would get called when u select the player with a button.  
+It worked but another problem came... the bars would start overlapping again...........
+<img width="434" alt="image" src="https://github.com/shawnroy2/tech-track-2023-2024/assets/27526178/ed9c0963-c786-4bf9-bef6-b44b6065b414">
+<img width="477" alt="image" src="https://github.com/shawnroy2/tech-track-2023-2024/assets/27526178/1578ff21-0170-4f1e-be5f-da5d4d55a289">  
+
+I simplified the function array and changed the width and padding of the bars so they would stop overlapping luckily this worked  
+
+<img width="267" alt="image" src="https://github.com/shawnroy2/tech-track-2023-2024/assets/27526178/7ab7a098-f0dd-4755-b90f-753c6f452f68">
+<img width="326" alt="image" src="https://github.com/shawnroy2/tech-track-2023-2024/assets/27526178/022b2e28-34a8-49eb-8501-0cd52736f6a5">
+<img width="387" alt="image" src="https://github.com/shawnroy2/tech-track-2023-2024/assets/27526178/e618a92a-9e2e-4c38-baaa-dffb048792a1">  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
